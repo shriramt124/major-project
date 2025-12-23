@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+torch
+transformers
+scipy
+soundfile
+datasets==2.19.0
+sentencepiece
+python-multipart
+librosa
+numpy
